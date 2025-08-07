@@ -3,11 +3,13 @@ import { BrowserRouter as Router, Routes, Route } from 'react-router-dom'
 import Header from './components/Header'
 import 'bootstrap-icons/font/bootstrap-icons.css'
 import Home from './pages/Home'
-import Collection from './pages/Collection'
-import About from './pages/About'
+import Location from './pages/Location'
+import Contact from './pages/Contact'
 import Notfound from './pages/Notfound'; 
 import CardDetail from './pages/CardDetail'
-import CollectionDetail from './pages/CollectionDetail'
+import LocationDetail from './pages/LocationDetail'
+import Footer from './components/Footer'
+
 
 const App = () => {
   return (
@@ -18,13 +20,14 @@ const App = () => {
 
           <Routes>
             <Route path='/' element={<Home />} />
-            <Route path='/collection' element={<Collection/>} />
-            <Route path='/about' element={<About/>} />
+            <Route path='/location' element={<Location/>} />
+            <Route path='/contact' element={<Contact/>} />
             <Route path='/card_detail/:id' element={<CardDetail/>} />
-            <Route path="/collection/:id" element={<CollectionDetail />} />
+            <Route path="/location/:id" element={<LocationDetail />} />\
             <Route path='*' element={<Notfound/>} />
           </Routes>
         </div>
+        <Footer/>
       </Router>
     </>
   )
