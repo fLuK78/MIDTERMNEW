@@ -1,4 +1,3 @@
-// src/pages/Home.js
 import React from "react";
 import Button from "../components/Button";
 import CardList from "../components/CardList";
