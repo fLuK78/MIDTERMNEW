@@ -1,6 +1,6 @@
 import React from 'react'
 
-const NotFound = () => {
+const Notfound = () => {
     return (
         <>
             <main className='flex-grow'>
@@ -13,4 +13,4 @@ const NotFound = () => {
     )
 }
 
-export default NotFound
+export default Notfound

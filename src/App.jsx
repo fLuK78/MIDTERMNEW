@@ -5,7 +5,7 @@ import 'bootstrap-icons/font/bootstrap-icons.css'
 import Home from './pages/Home'
 import Collection from './pages/Collection'
 import About from './pages/About'
-import NotFound from './pages/NotFound';
+import Notfound from './pages/Notfound'; 
 import CardDetail from './pages/CardDetail'
 import CollectionDetail from './pages/CollectionDetail'
 
@@ -22,7 +22,7 @@ const App = () => {
             <Route path='/about' element={<About/>} />
             <Route path='/card_detail/:id' element={<CardDetail/>} />
             <Route path="/collection/:id" element={<CollectionDetail />} />
-            <Route path='*' element={<NotFound/>} />
+            <Route path='*' element={<Notfound/>} />
           </Routes>
         </div>
       </Router>
